@@ -1,4 +1,4 @@
-package main // ini adalah perubahan yang saya buat
+package main // ini adalah perubahan yang saya buat untuk tugas WGTIK
 
 import (
 	"fmt"
