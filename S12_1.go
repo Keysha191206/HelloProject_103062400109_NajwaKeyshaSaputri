@@ -1,4 +1,4 @@
-package main
+package main // ini adalah perubahan yang saya buat
 
 import (
 	"fmt"
